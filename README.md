@@ -6,3 +6,7 @@
 - Nama: Daniel Prasetyo Deswanto
 - Kelas:1KA01
 - NPM: 10126127
+## Yoshika Prayoga 
+- Nama: Yoshika Prayoga
+- Kelas: 1KA01
+- NPM: 10126641
