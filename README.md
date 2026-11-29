@@ -2,3 +2,11 @@
 - Nama: Erza Farandi Ahmad
 - Kelas: 1KA01
 - NPM: 10126176
+## Daniel Prasetyo Deswanto
+- Nama: Daniel Prasetyo Deswanto
+- Kelas:1KA01
+- NPM: 10126127
+## Yoshika Prayoga 
+- Nama: Yoshika Prayoga
+- Kelas: 1KA01
+- NPM: 10126641
