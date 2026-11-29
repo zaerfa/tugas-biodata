@@ -14,3 +14,7 @@
 - Nama: Meazza El-Fatah Firdaus
 - Kelas: 1KA01
 - NPM: 10126341
+## Muhamad Dzaky Firdaus
+- Nama: Muhamad Dzaky Firdaus
+- Kelas: 1KA01
+- NPM: 10126357
